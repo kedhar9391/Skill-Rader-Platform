@@ -125,6 +125,7 @@ Project Analysis
 Frontend: A modern React application (v18) built with Vite. It uses recharts for complex data visualization (like Radar charts and Skill breakdown bars), axios for API communication, and react-router-dom for navigation.
 Backend: A robust Java 17 + Spring Boot 3 application utilizing Maven for dependency management. It connects to a MongoDB database to persist user analyses and repository data. (It's also completely decoupled from Lombok for better cross-platform compilation reliability).
 Integration: Relies on the GitHub REST API to fetch a user's repositories, languages, commit history, and activity.
+
 2. Core Engine (SkillAnalysisService): The core intelligence of the platform resides in the backend service, which evaluates a developer across six key domains:
 
 Frontend: Evaluates exposure to JS/TS, React, Vue, HTML/CSS.
@@ -133,6 +134,7 @@ DevOps: Looks for Docker, Kubernetes, CI/CD pipelines, and Terraform.
 Database: Analyzes SQL/NoSQL usage.
 DSA (Data Structures & Algorithms): Identifies LeetCode, competitive programming, and algorithm-based repositories.
 Consistency: Measures commit frequency, repository recency, and account age.
+
 3. Features & Insights:
 
 Job Role Compatibility: Calculates a percentage match for industry roles like Frontend Developer, Backend Developer, Full Stack Developer, DevOps Engineer, and Data Engineer.
