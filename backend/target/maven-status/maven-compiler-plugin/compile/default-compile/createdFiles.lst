@@ -1,0 +1,13 @@
+com\skillradar\model\SkillAnalysis$JobRoleMatch.class
+com\skillradar\repository\UserRepository.class
+com\skillradar\SkillRadarApplication.class
+com\skillradar\model\Repository.class
+com\skillradar\service\GitHubService.class
+com\skillradar\model\SkillAnalysis.class
+com\skillradar\repository\SkillAnalysisRepository.class
+com\skillradar\service\SkillAnalysisService.class
+com\skillradar\model\User.class
+com\skillradar\service\AnalysisOrchestrationService.class
+com\skillradar\config\WebConfig.class
+com\skillradar\controller\AnalysisController.class
+com\skillradar\repository\RepositoryRepo.class
